@@ -5,11 +5,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -26,5 +28,18 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
