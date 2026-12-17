@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0001-two-sum/) | Easy |
 | [0088-merge-sorted-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0088-merge-sorted-array/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 ## Hash Table
@@ -48,4 +49,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0088-merge-sorted-array/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 <!---LeetCode Topics End-->
