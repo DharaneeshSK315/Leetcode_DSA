@@ -20,6 +20,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+| [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,4 +60,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
 <!---LeetCode Topics End-->
