@@ -9,6 +9,7 @@
 | [0152-maximum-product-subarray](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1550-three-consecutive-odds/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -37,6 +38,7 @@
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
