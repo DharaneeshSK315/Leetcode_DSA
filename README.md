@@ -10,6 +10,7 @@
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1550-three-consecutive-odds/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -18,6 +19,7 @@
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +41,7 @@
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -67,4 +70,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
