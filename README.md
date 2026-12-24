@@ -18,6 +18,7 @@
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
@@ -58,6 +59,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 ## Divide and Conquer
@@ -76,6 +78,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0088-merge-sorted-array/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -108,5 +111,6 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 <!---LeetCode Topics End-->
