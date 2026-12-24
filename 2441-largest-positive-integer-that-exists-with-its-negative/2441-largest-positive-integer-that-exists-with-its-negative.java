@@ -1,19 +1,15 @@
 class Solution {
     public int findMaxK(int[] nums) {
-        Arrays.sort(nums);
-        ArrayList<Integer> list=new ArrayList<>();
-        for(int x:nums)
+       HashSet set=new HashSet<>();
+       int max=-1;
+       for(int x:nums)
+       {
+        if(set.contains(-x))
         {
-            list.add(x);
+            max=Math.max(max,Math.abs(x));
         }
-        for(int i=nums.length-1;i>=0;i--)
-        {
-            int tar=-nums[i];
-            if(list.contains(tar))
-            {
-                return nums[i];
-            }
-        }
-        return -1;
+        set.add(x);
+       }
+       return max;
     }
 }
