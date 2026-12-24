@@ -16,6 +16,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
@@ -32,11 +33,13 @@
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
 ## Binary Search
@@ -70,6 +73,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
