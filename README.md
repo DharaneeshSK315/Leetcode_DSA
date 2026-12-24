@@ -22,6 +22,7 @@
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
@@ -36,6 +37,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +80,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
