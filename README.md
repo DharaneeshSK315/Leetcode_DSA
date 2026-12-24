@@ -26,6 +26,7 @@
 | [2016-maximum-difference-between-increasing-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3151-special-array-i](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3151-special-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -51,6 +52,7 @@
 | ------- | ------- |
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +73,7 @@
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -91,6 +94,7 @@
 | [0088-merge-sorted-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
