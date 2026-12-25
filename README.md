@@ -29,6 +29,7 @@
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
@@ -122,6 +123,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
