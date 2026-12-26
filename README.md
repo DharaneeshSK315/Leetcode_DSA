@@ -21,6 +21,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1550-three-consecutive-odds](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1550-three-consecutive-odds/) | Easy |
@@ -139,6 +140,7 @@
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0724-find-pivot-index](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0724-find-pivot-index/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
