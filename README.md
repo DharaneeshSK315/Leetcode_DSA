@@ -134,11 +134,13 @@
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2810-faulty-keyboard](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2810-faulty-keyboard/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
+| [2810-faulty-keyboard](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2810-faulty-keyboard/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
