@@ -106,6 +106,7 @@
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1704-determine-if-string-halves-are-alike](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
@@ -129,6 +130,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
+| [1704-determine-if-string-halves-are-alike](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
