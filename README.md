@@ -38,6 +38,7 @@
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [3151-special-array-i](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3151-special-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -129,6 +130,7 @@
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
