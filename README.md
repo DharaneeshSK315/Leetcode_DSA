@@ -118,6 +118,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Dynamic Programming
@@ -129,6 +130,7 @@
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 ## Simulation
@@ -167,4 +169,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1672-richest-customer-wealth/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 <!---LeetCode Topics End-->
