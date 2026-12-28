@@ -45,6 +45,7 @@
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3151-special-array-i](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3151-special-array-i/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,6 +67,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +77,7 @@
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
