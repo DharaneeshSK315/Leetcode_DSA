@@ -36,6 +36,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
@@ -61,6 +62,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -131,6 +133,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Dynamic Programming
@@ -190,4 +193,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 <!---LeetCode Topics End-->
