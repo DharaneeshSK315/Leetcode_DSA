@@ -43,6 +43,7 @@
 | [2733-neither-minimum-nor-maximum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3151-special-array-i](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/3151-special-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -64,6 +65,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,6 +74,7 @@
 | [1512-number-of-good-pairs](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2582-pass-the-pillow](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2582-pass-the-pillow/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +192,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1672-richest-customer-wealth/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
