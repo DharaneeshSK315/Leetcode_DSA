@@ -14,6 +14,7 @@
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0724-find-pivot-index](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
@@ -86,6 +87,7 @@
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -144,6 +146,7 @@
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -163,6 +166,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 ## Sliding Window
