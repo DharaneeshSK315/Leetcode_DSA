@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0041-first-missing-positive/) | Hard |
 | [0088-merge-sorted-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
@@ -52,6 +53,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0041-first-missing-positive](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0041-first-missing-positive/) | Hard |
 | [0169-majority-element](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0219-contains-duplicate-ii/) | Easy |
