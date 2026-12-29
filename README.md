@@ -158,6 +158,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0058-length-of-last-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1704-determine-if-string-halves-are-alike](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
