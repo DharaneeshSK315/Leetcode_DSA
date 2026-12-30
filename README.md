@@ -16,6 +16,7 @@
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -62,6 +63,7 @@
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0645-set-mismatch](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0645-set-mismatch/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -110,6 +112,7 @@
 | [0268-missing-number](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0561-array-partition](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
