@@ -156,6 +156,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
@@ -172,6 +173,7 @@
 | [0058-length-of-last-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0344-reverse-string/) | Easy |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1704-determine-if-string-halves-are-alike](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -231,4 +233,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/0075-sort-colors/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/DharaneeshSK315/Leetcode_DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 <!---LeetCode Topics End-->
